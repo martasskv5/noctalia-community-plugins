@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "socket_path": {
+      "label": "Agent Socket Path",
+      "description": "Path to the ssh-agent UNIX socket. Leave empty to use $XDG_RUNTIME_DIR/noctalia-ssh-agent.sock. The socket must be owned by you; any other socket is refused"
+    },
+    "sessions_file": {
+      "label": "Saved Sessions File",
+      "description": "JSON file used to store saved SSH sessions"
+    },
+    "default_key_browse_path": {
+      "label": "Default Key Browse Path",
+      "description": "Default path used when browsing for SSH keys to add"
+    },
+    "terminal_command": {
+      "label": "Preferred Terminal",
+      "description": "Optional terminal command used to launch SSH sessions (e.g. kitty). It is run through the shell with '-e sh -lc <ssh command>' appended. Leave empty to use the system default terminal"
+    },
+    "show_saved_sessions": {
+      "label": "Show Saved Sessions",
+      "description": "Display saved SSH sessions in the main window"
+    },
+    "show_notifications": {
+      "label": "Show Notifications",
+      "description": "Display success and failure toasts for SSH operations"
+    },
+    "key_lifetime": {
+      "label": "Key Lifetime (minutes)",
+      "description": "Remove keys from the agent automatically after this many minutes. 0 keeps them until the agent stops"
+    },
+    "confirm_key_use": {
+      "label": "Confirm Each Key Use",
+      "description": "Ask for confirmation (via askpass) every time a loaded key is used to sign in"
+    },
+    "auto_start_mode": {
+      "label": "Startup Behavior",
+      "description": "What to do when Noctalia starts",
+      "options": {
+        "create_new": "Create New",
+        "connect_existing": "Connect Existing",
+        "ask_each_time": "Ask Each Time"
+      }
+    },
+    "reopen_panel_on_key_add": {
+      "label": "Reopen Panel on Key Add",
+      "description": "Automatically reopen the SSH Agent panel after adding a key"
+    }
+  }
+}
