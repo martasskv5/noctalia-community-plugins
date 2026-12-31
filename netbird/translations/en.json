@@ -1,0 +1,20 @@
+{
+  "settings.refreshInterval": "Refresh interval",
+  "settings.refreshIntervalDesc": "How often to poll NetBird status (ms, minimum 1000)",
+  "settings.compactMode": "Compact mode",
+  "settings.compactModeDesc": "Show only the icon in the bar",
+  "settings.showIpAddress": "Show IP address",
+  "settings.showIpAddressDesc": "Display your NetBird IP when connected",
+  "settings.showPeerCount": "Show peer count",
+  "settings.showPeerCountDesc": "Display connected / total peers",
+  "settings.hideDisconnected": "Hide disconnected peers",
+  "settings.hideDisconnectedDesc": "Hide offline peers from the panel list",
+  "settings.terminalCommand": "Terminal command",
+  "settings.terminalCommandDesc": "Terminal used for SSH, run through the shell with 'ssh <peer ip>' appended (e.g. kitty -e)",
+  "settings.pingCount": "Ping count",
+  "settings.pingCountDesc": "Number of pings when pinging a peer (1–100)",
+  "settings.defaultPeerAction": "Default peer action",
+  "settings.defaultPeerActionDesc": "Left-click action: copy-ip, ssh, or ping",
+  "settings.adminConsoleUrl": "Admin console URL",
+  "settings.adminConsoleUrlDesc": "http(s) URL opened by the Admin Console button"
+}

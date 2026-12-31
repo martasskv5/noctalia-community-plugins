@@ -1,0 +1,90 @@
+# NetBird for Noctalia v5 — a port of Cleboost's NetBird plugin (MIT,
+# https://noctalia.dev/plugins/netbird) to the v5 Luau plugin API.
+
+id         = "martasskv5/netbird"
+name       = "NetBird"
+version    = "2.1.0"
+plugin_api = 9
+author     = "martasskv5"
+license    = "MIT"
+description = "NetBird VPN status, peer list, and quick controls"
+tags       = ["bar", "panel", "service", "network", "privacy"]
+
+[[widget]]
+id    = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id     = "panel"
+entry  = "panel.luau"
+width  = 480
+height = 500
+placement = "floating"
+position  = "center"
+
+[[service]]
+id    = "service"
+entry = "service.luau"
+
+[[setting]]
+key             = "refreshInterval"
+type            = "number"
+label_key       = "settings.refreshInterval"
+description_key = "settings.refreshIntervalDesc"
+default         = 5000
+
+[[setting]]
+key             = "compactMode"
+type            = "bool"
+label_key       = "settings.compactMode"
+description_key = "settings.compactModeDesc"
+default         = false
+
+[[setting]]
+key             = "showIpAddress"
+type            = "bool"
+label_key       = "settings.showIpAddress"
+description_key = "settings.showIpAddressDesc"
+default         = true
+
+[[setting]]
+key             = "showPeerCount"
+type            = "bool"
+label_key       = "settings.showPeerCount"
+description_key = "settings.showPeerCountDesc"
+default         = true
+
+[[setting]]
+key             = "hideDisconnected"
+type            = "bool"
+label_key       = "settings.hideDisconnected"
+description_key = "settings.hideDisconnectedDesc"
+default         = false
+
+[[setting]]
+key             = "terminalCommand"
+type            = "string"
+label_key       = "settings.terminalCommand"
+description_key = "settings.terminalCommandDesc"
+default         = ""
+
+[[setting]]
+key             = "pingCount"
+type            = "number"
+label_key       = "settings.pingCount"
+description_key = "settings.pingCountDesc"
+default         = 5
+
+[[setting]]
+key             = "defaultPeerAction"
+type            = "string"
+label_key       = "settings.defaultPeerAction"
+description_key = "settings.defaultPeerActionDesc"
+default         = "copy-ip"
+
+[[setting]]
+key             = "adminConsoleUrl"
+type            = "string"
+label_key       = "settings.adminConsoleUrl"
+description_key = "settings.adminConsoleUrlDesc"
+default         = "https://app.netbird.io/"
